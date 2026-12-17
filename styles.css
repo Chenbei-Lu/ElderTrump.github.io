@@ -552,8 +552,14 @@ h3 {
   border-top: 1px solid var(--line);
 }
 
-.news-timeline {
-  overflow: visible;
+@media screen {
+  .news-timeline {
+    box-sizing: content-box;
+    max-height: min(var(--news-height, 29rem), max(12rem, 100svh - 120px));
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-gutter: stable;
+  }
 }
 
 .timeline-item {
@@ -856,6 +862,10 @@ h3 {
   .talk-item {
     grid-template-columns: 82px minmax(0, 1fr);
     gap: 12px;
+  }
+
+  .news-timeline .timeline-item {
+    padding-block: 9px;
   }
 
   .honor-item {

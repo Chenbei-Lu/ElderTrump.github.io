@@ -10,7 +10,7 @@
     <meta property="og:type" content="website">
     <link rel="icon" href="favicon.png?v=20260814-cat-centered">
     <link rel="apple-touch-icon" href="favicon.png?v=20260814-cat-centered">
-    <link rel="stylesheet" href="styles.css?v=20261217-rl-profile">
+    <link rel="stylesheet" href="styles.css?v=20261217-news-scroll">
   </head>
   <body>
     <main>
@@ -33,13 +33,13 @@
         <div class="content-column">
           <section class="intro-section">
             <h2>About</h2>
-            <div class="about-copy"><p>My research focuses on the theoretical foundations of reinforcement learning, with connections to optimization and control. I am an Eric and Wendy Schmidt AI in Science Postdoctoral Fellow at the AI for Science Institute and Duffield College of Engineering, Cornell University, working with <a href="https://www.peese.org/professor/" target="_blank" rel="noreferrer">Prof. Fengqi You</a>. I received my Ph.D. in Computer Science from the Institute for Interdisciplinary Information Sciences at Tsinghua University in 2025, advised by <a href="https://iiis.tsinghua.edu.cn/en/People/Faculty/DuanRan.htm" target="_blank" rel="noreferrer">Prof. Ran Duan</a> and <a href="https://sse.cuhk.edu.cn/en/faculty/wuchenye" target="_blank" rel="noreferrer">Prof. Chenye Wu</a>. From 2023 to 2024, I was a visiting student researcher in Computing and Mathematical Sciences at Caltech, working with <a href="https://adamwierman.com/" target="_blank" rel="noreferrer">Prof. Adam Wierman</a>. I received my bachelor's degree in Computer Software Engineering from Huazhong University of Science and Technology in 2020.</p></div>
+            <div class="about-copy"><p>I study the theoretical foundations of reinforcement learning, with a particular interest in the interplay between learning, optimization, and control. I am an Eric and Wendy Schmidt AI in Science Postdoctoral Fellow at the AI for Science Institute and Duffield College of Engineering, Cornell University, working with <a href="https://www.peese.org/professor/" target="_blank" rel="noreferrer">Prof. Fengqi You</a>. I received my Ph.D. in Computer Science from the Institute for Interdisciplinary Information Sciences at Tsinghua University in 2025, advised by <a href="https://iiis.tsinghua.edu.cn/en/People/Faculty/DuanRan.htm" target="_blank" rel="noreferrer">Prof. Ran Duan</a> and <a href="https://sse.cuhk.edu.cn/en/faculty/wuchenye" target="_blank" rel="noreferrer">Prof. Chenye Wu</a>. From 2023 to 2024, I was a visiting student researcher in Computing and Mathematical Sciences at Caltech, working with <a href="https://adamwierman.com/" target="_blank" rel="noreferrer">Prof. Adam Wierman</a>. I received my bachelor's degree in Computer Software Engineering from Huazhong University of Science and Technology in 2020.</p></div>
           </section>
 
           <section class="content-section research-section" id="research">
             <div class="section-heading research-heading research-heading-solo">
               <h2>Research</h2>
-              <p class="research-statement">I work on reinforcement learning and control theory, focusing on a central barrier to deploying learning agents in the real world: making them safe, stable, and reliable. In practice, agents rarely have abundant data, accurate forecasts, or stationary environments, yet they are expected to operate without failing. My work studies how to achieve strong data efficiency without giving up strict safety and stability guarantees.</p>
+              <p class="research-statement">I work on the theoretical foundations of reinforcement learning and control. A central question in my research is how the underlying structure of a decision problem determines the difficulty of learning. I study how properties such as Bellman convexity and Lyapunov stability, as well as predictive information, can be exploited to develop provably efficient learning algorithms. I am particularly interested in understanding when reliable decision-making is possible with limited data and stringent safety constraints.</p>
               <p class="research-statement">Much of this work is motivated by power and energy systems and the growing challenge of integrating AI data centers with the electricity grid, where physical limits leave little room for trial and error.</p>
             </div>
             
@@ -130,7 +130,7 @@
             <div class="section-heading">
               <h2>News</h2>
             </div>
-            <div class="timeline news-timeline"><div class="timeline-item">
+            <div class="timeline news-timeline" tabindex="0" role="region" aria-label="News"><div class="timeline-item">
         <span>Dec. 2026</span>
         <div class="news-copy">
           <span class="news-prefix">ICLR 2027</span>
@@ -185,6 +185,17 @@
           <p>Our paper on <a href="https://openreview.net/pdf?id=aEsIW59zDm" target="_blank" rel="noreferrer">approximate factorization for reinforcement learning</a> was presented in Vancouver.</p>
         </div>
       </div></div>
+            <script>
+              (() => {
+                const news = document.querySelector('.news-timeline');
+                const rows = Array.from(news.children).slice(0, 5);
+                const observer = new ResizeObserver(() => {
+                  const height = rows.reduce((sum, row) => sum + row.getBoundingClientRect().height, 0);
+                  news.style.setProperty('--news-height', Math.ceil(height) + 'px');
+                });
+                rows.forEach(row => observer.observe(row));
+              })();
+            </script>
           </section>
 
           <section class="content-section" id="talks">
@@ -214,6 +225,7 @@
               <h2>Selected Honors and Fellowships</h2>
             </div>
             <div class="honors-list">
+              <div class="honor-item"><span>2026</span><p>Top Reviewer, NeurIPS 2026</p></div>
               <div class="honor-item"><span>2025</span><p>Eric &amp; Wendy Schmidt AI in Science Postdoctoral Fellowship</p></div>
               <div class="honor-item"><span>2025</span><p>IIIS Outstanding Graduate Award</p></div>
               <div class="honor-item"><span>2024</span><p>Toyota Outstanding Scholarship</p></div>
@@ -226,7 +238,7 @@
             <h2>Teaching</h2>
             <div class="teaching-list"><section class="teaching-group">
         <h3>Guest lectures</h3>
-        <ul><li>Fall 2025: AI for Science, Cornell University</li><li>Fall 2025: AI for Energy Systems, Cornell University</li><li>Spring 2026: Deep Learning, Cornell University</li></ul>
+        <ul><li>Fall 2025 and Fall 2026: AI for Science, Cornell University</li><li>Fall 2025: AI for Energy Systems, Cornell University</li><li>Spring 2026: Deep Learning, Cornell University</li></ul>
       </section><section class="teaching-group">
         <h3>Teaching assistance</h3>
         <ul><li>Fall 2021: Combinatorial Mathematics, Tsinghua University</li><li>Fall 2022: AI Research Practice, Yao Class, Tsinghua University</li></ul>

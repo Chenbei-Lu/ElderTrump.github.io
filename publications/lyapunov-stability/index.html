@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Statistical Value of Lyapunov Stability in Reinforcement Learning | ICLR 2027</title>
+    <meta name="description" content="Chenbei Lu and Zaiwei Chen. The Statistical Value of Lyapunov Stability in Reinforcement Learning. Accepted to ICLR 2027.">
+    <link rel="canonical" href="https://luchenbei.com/publications/lyapunov-stability/">
+    <link rel="icon" href="../../favicon.png">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../paper.css">
+    <meta name="citation_title" content="The Statistical Value of Lyapunov Stability in Reinforcement Learning">
+    <meta name="citation_author" content="Chenbei Lu">
+    <meta name="citation_author" content="Zaiwei Chen">
+    <meta name="citation_publication_date" content="2027">
+    <meta name="citation_conference_title" content="International Conference on Learning Representations">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "@id": "https://luchenbei.com/publications/lyapunov-stability/#article",
+      "url": "https://luchenbei.com/publications/lyapunov-stability/",
+      "headline": "The Statistical Value of Lyapunov Stability in Reinforcement Learning",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://luchenbei.com/#chenbei-lu",
+          "name": "Chenbei Lu",
+          "url": "https://luchenbei.com/"
+        },
+        {
+          "@type": "Person",
+          "name": "Zaiwei Chen"
+        }
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "International Conference on Learning Representations (ICLR 2027)"
+      },
+      "sameAs": "https://arxiv.org/abs/2612.20418",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://arxiv.org/pdf/2612.20418"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <main class="paper">
+      <nav><a href="../../">Chenbei Lu</a> / <a href="../../#publications">Selected Publications</a></nav>
+      <article>
+        <h1>The Statistical Value of Lyapunov Stability in Reinforcement Learning</h1>
+        <p class="byline">Chenbei Lu and Zaiwei Chen</p>
+        <p>Accepted to the International Conference on Learning Representations (ICLR 2027).</p>
+        <p><a href="https://arxiv.org/pdf/2612.20418">PDF</a> &middot; <a href="https://arxiv.org/abs/2612.20418">arXiv:2612.20418</a></p>
+        <h2>Abstract</h2>
+        <p>Reinforcement learning for long-running tasks, such as robotic and queueing control, must achieve high reward while maintaining stability. Tracking errors and queue lengths can grow without bound, so finite data can cover only part of the state space. We show how a global stability constraint makes learning in countably infinite MDPs effectively finite: negative Lyapunov drift concentrates long-run occupancy near a finite region, the Lyapunov core. We propose a model-based algorithm, LyCore, which samples drift uniformly in the core, estimates rewards and transitions more precisely near its center, and uses a known stabilizing policy outside it. We show that, with high probability the resulting policy is globally stable and near-optimal among stable policies sharing a fixed reference action. With the other parameters fixed, the polynomial dependence on reward accuracy &epsilon; is &epsilon;<sup>&minus;max{2,&nu;}</sup> for performance learning and &epsilon;<sup>&minus;&nu;</sup> for stability learning, where &nu; describes how the core grows with its radius. We prove the matching upper and lower bounds for stable near-optimal policy learning up to logarithmic factors in a broad parameter regime. A multi-shell experiment tests these accuracy exponents, and nonlinear voltage control on the IEEE 33-bus feeder illustrates the performance.</p>
+        <details>
+          <summary>BibTeX</summary>
+          <pre>@inproceedings{lu2027lyapunov,
+  title = {{The Statistical Value of Lyapunov Stability in Reinforcement Learning}},
+  author = {Chenbei Lu and Zaiwei Chen},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027},
+  url = {https://arxiv.org/abs/2612.20418}
+}</pre>
+        </details>
+      </article>
+    </main>
+  </body>
+</html>

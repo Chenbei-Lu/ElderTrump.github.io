@@ -1,0 +1,61 @@
+.paper {
+  width: min(46rem, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 36px 0 64px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.paper nav, .paper details {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.paper h1 {
+  margin: 36px 0 16px;
+  font-size: 2rem;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.paper .byline {
+  font-size: 1.2rem;
+}
+
+.paper h2 {
+  margin: 30px 0 0;
+  font-size: 1.35rem;
+}
+
+.paper p {
+  margin: 8px 0;
+}
+
+.paper a, .paper summary {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.paper .formula {
+  white-space: nowrap;
+}
+
+.paper details {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.paper pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .paper h1 {
+    font-size: 1.55rem;
+  }
+}

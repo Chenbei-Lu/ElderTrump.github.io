@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bellman-Convex Reinforcement Learning in Continuous Markov Decision Processes | ICLR 2027</title>
+    <meta name="description" content="Chenbei Lu and Laixi Shi. Bellman-Convex Reinforcement Learning in Continuous Markov Decision Processes. Accepted to ICLR 2027.">
+    <link rel="canonical" href="https://luchenbei.com/publications/bellman-convex-rl/">
+    <link rel="icon" href="../../favicon.png">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../paper.css">
+    <meta name="citation_title" content="Bellman-Convex Reinforcement Learning in Continuous Markov Decision Processes">
+    <meta name="citation_author" content="Chenbei Lu">
+    <meta name="citation_author" content="Laixi Shi">
+    <meta name="citation_publication_date" content="2027">
+    <meta name="citation_conference_title" content="International Conference on Learning Representations">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "@id": "https://luchenbei.com/publications/bellman-convex-rl/#article",
+      "url": "https://luchenbei.com/publications/bellman-convex-rl/",
+      "headline": "Bellman-Convex Reinforcement Learning in Continuous Markov Decision Processes",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://luchenbei.com/#chenbei-lu",
+          "name": "Chenbei Lu",
+          "url": "https://luchenbei.com/"
+        },
+        {
+          "@type": "Person",
+          "name": "Laixi Shi"
+        }
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "International Conference on Learning Representations (ICLR 2027)"
+      },
+      "sameAs": "https://openreview.net/forum?id=0xubI3fLZa",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://openreview.net/pdf?id=0xubI3fLZa"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <main class="paper">
+      <nav><a href="../../">Chenbei Lu</a> / <a href="../../#publications">Selected Publications</a></nav>
+      <article>
+        <h1>Bellman-Convex Reinforcement Learning in Continuous Markov Decision Processes</h1>
+        <p class="byline">Chenbei Lu and Laixi Shi</p>
+        <p>Accepted to the International Conference on Learning Representations (ICLR 2027).</p>
+        <p><a href="https://openreview.net/pdf?id=0xubI3fLZa">PDF</a> &middot; <a href="https://openreview.net/forum?id=0xubI3fLZa">OpenReview</a></p>
+        <h2>Abstract</h2>
+        <p>Reinforcement learning in continuous state and action spaces faces two fundamental challenges: sample complexity grows exponentially with dimension, while planning may require high-dimensional nonconvex optimization over continuous actions. Yet many real-world problems in operations and control possess exploitable convex structure. We introduce <em>Bellman convexity</em>, a framework under which Bellman updates preserve convexity and Lipschitz continuity of both <i>Q</i> functions and value functions, capturing a broad family of convex sequential decision making problems arising in robotics, autonomous systems, and energy systems. Under generative-model access, we develop Bellman envelope regression (BER), which adaptively samples proximal anchors of noisy Bellman targets and converts the anchor values into global convex envelopes. Embedding BER in fitted <i>Q</i>-iteration yields fixed-discount sample complexity <span class="formula">&#213;(&epsilon;<sup>&minus;2&minus;(d<sub>s</sub>+d<sub>a</sub>)/2</sup>)</span> for uniform recovery of <i>Q</i><sup>&starf;</sup>, and we prove a matching lower bound in the &epsilon;-accuracy exponent. Counterintuitively, we uncover a sharp separation from standard RL theory: Bellman convexity makes policy learning statistically easier than uniform <i>Q</i><sup>&starf;</sup> recovery by removing the action dimension from the accuracy exponent. An &epsilon;-optimal policy can be learned with <span class="formula">&#213;(&epsilon;<sup>&minus;2&minus;d<sub>s</sub>/2</sup>)</span> samples, matching the fixed-discount lower bound. Finally, we show that the deterministic planning steps used by our algorithms are convex programs and, under standard linear or conic descriptions, admit LP, SOCP, or SDP formulations.</p>
+        <small>Abstract: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+        <details>
+          <summary>BibTeX</summary>
+          <pre>@inproceedings{lu2027bellman,
+  title = {{Bellman-Convex Reinforcement Learning in Continuous Markov Decision Processes}},
+  author = {Chenbei Lu and Laixi Shi},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027},
+  url = {https://openreview.net/forum?id=0xubI3fLZa}
+}</pre>
+        </details>
+      </article>
+    </main>
+  </body>
+</html>
